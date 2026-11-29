@@ -8,7 +8,7 @@ public class RecentCounterPractice {                                            
      * Window rule: count pings in the inclusive range [t - 3000, t].
      */
     static class RecentCounter {
-        @SuppressWarnings("unused")
+        @SuppressWarnings("unused")     
         private final Queue<Integer> queue = new ArrayDeque<>();
 
         public RecentCounter() {
