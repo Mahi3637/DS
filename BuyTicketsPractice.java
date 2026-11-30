@@ -27,9 +27,11 @@ public class BuyTicketsPractice {                                          //207
             if(tickets.length == 0){
                 return 0;
             }
+
             int  n = tickets.length;
             int [] remaining = new int [n];
 
+            
             for(int i = 0; i<n ; i++){
                 remaining[i] = tickets[i];
             }
@@ -39,8 +41,8 @@ public class BuyTicketsPractice {                                          //207
             int rear = 0;
             int size = 0;
 
-            for(int i = 0; i<n i ++){
-                line [rear] = i;
+            for(int j = 0; j<n; j ++){
+                line [rear] = j;
                 rear = rear+1%n;
                 size++;
             }
@@ -53,7 +55,7 @@ public class BuyTicketsPractice {                                          //207
                 time ++;
                 remaining[person]--;
             }
-            if(person == k && remaining[person] ==0){
+            if(remaining[person] == k && remaining[person] ==0){
                 return time;
             }
 
